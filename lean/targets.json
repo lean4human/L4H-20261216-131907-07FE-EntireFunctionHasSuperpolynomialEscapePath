@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-131907-07FE-EntireFunctionHasSuperpolynomialEscapePath",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1e8171dbe6e58302d2778df7d0e2f85f0daee5fc967a1c12abd3d47e07d69a82",
+      "source": {
+        "revision": "f29e7a95e9003fbadcfcb0b122fe19d2f1a6eb47",
+        "path": "README.md",
+        "sha256": "15d31b34abb21fc4d8d1c2cbac7a88ed68f7b00324b68743f71b085ca86ab6de",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Paul Erdős, Some unsolved problems (1961), printed p. 249, Section IV, item 6, equation IV.6.1 and the preceding sentence.",
+        "prior_credit": "Erdős credits Ralph P. Boas Jr. with the unpublished proof. An unsigned note shared by Przemek Chojecki gives a proof using Wu’s theorem. HongJin HE supplies an independent Lean proof."
+      },
+      "reading": {
+        "en": {
+          "statement": "A path to infinity is a continuous map $\\gamma:\\mathbb{R}\\to\\mathbb{C}$ with $|\\gamma(t)|\\to+\\infty$ as $t\\to+\\infty$. Only its restriction to $[0,\\infty)$ is relevant.\n\nEvery such $f$ admits a path $\\gamma$ to infinity such that, for every $n\\in\\mathbb{N}$,\n\n$$\n\\lim_{t\\to+\\infty}\\left|\\frac{f(\\gamma(t))}{\\gamma(t)^n}\\right|=+\\infty.\n$$",
+          "title": "Superpolynomial growth of transcendental entire functions along one path",
+          "value": "The formal target records that one path works for every polynomial power."
+        },
+        "zh": {
+          "statement": "趋于无穷远的路径是连续映射 $\\gamma:\\mathbb{R}\\to\\mathbb{C}$，满足 $t\\to+\\infty$ 时 $|\\gamma(t)|\\to+\\infty$。只用到它在 $[0,\\infty)$ 上的限制。\n\n对每个这样的 $f$，存在一条趋于无穷远的路径 $\\gamma$，使每个 $n\\in\\mathbb{N}$ 都满足\n\n$$\n\\lim_{t\\to+\\infty}\\left|\\frac{f(\\gamma(t))}{\\gamma(t)^n}\\right|=+\\infty.\n$$",
+          "title": "超越整函数沿同一条路径的超多项式增长",
+          "value": "形式化目标明确同一条路径同时适用于所有多项式幂次。"
+        }
+      }
+    }
+  }
 }
