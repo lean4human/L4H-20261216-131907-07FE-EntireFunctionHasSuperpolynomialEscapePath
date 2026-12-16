@@ -15,14 +15,14 @@
       "state": "preparing",
       "target_digest": "1e8171dbe6e58302d2778df7d0e2f85f0daee5fc967a1c12abd3d47e07d69a82",
       "source": {
-        "revision": "00940287ded9fb7b5220b6ce6d32ca12591a1c8a",
+        "revision": "15a5141822ac45c5bb08afc08280456514d6afa6",
         "path": "README.md",
-        "sha256": "c8f544a8b2686907a0d6956ef12ca0e52f8b47f2312e4a681de05dd6c1b8d4ba",
+        "sha256": "e628c071f506eced024846f7eef1c338633970f0c5ea191ba64e7df854a379a0",
         "authors": [
           "Paul Erdős"
         ],
         "locator": "Paul Erdős, Some unsolved problems (1961), printed p. 249, Section IV, item 6, equation IV.6.1 and the preceding sentence.",
-        "prior_credit": "Erdős credits Ralph P. Boas Jr. with the unpublished proof. An unsigned note shared by Przemek Chojecki gives a proof using Wu’s theorem. HongJin HE supplies an independent Lean proof."
+        "prior_credit": "Erdős credits Ralph P. Boas Jr. with an unpublished proof. HongJin HE supplies an independent Lean proof of the complete proposition. Przemek Chojecki shared a later unsigned note discussing the question."
       },
       "reading": {
         "en": {
