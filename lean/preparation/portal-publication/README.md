@@ -25,3 +25,35 @@ The portal freezes the statement below and registers the exact [Lean target](../
 ## Definitions and assumptions
 
     Let $f:\mathbb{C}\to\mathbb{C}$ be complex differentiable everywhere and suppose that it is not a polynomial function.
+
+## Source attribution
+
+Authors: Paul Erdős
+
+Location: Paul Erdős, Some unsolved problems (1961), printed p. 249, Section IV, item 6, equation IV.6.1 and the preceding sentence.
+
+Erdős credits Ralph P. Boas Jr. with the unpublished proof. An unsigned note shared by Przemek Chojecki gives a proof using Wu’s theorem. HongJin HE supplies an independent Lean proof.
+
+Previous manuscript commit: `f29e7a95e9003fbadcfcb0b122fe19d2f1a6eb47`
+
+## 中文题名
+
+超越整函数沿同一条路径的超多项式增长
+
+## 中文题面
+
+趋于无穷远的路径是连续映射 $\gamma:\mathbb{R}\to\mathbb{C}$，满足 $t\to+\infty$ 时 $|\gamma(t)|\to+\infty$。只用到它在 $[0,\infty)$ 上的限制。
+
+对每个这样的 $f$，存在一条趋于无穷远的路径 $\gamma$，使每个 $n\in\mathbb{N}$ 都满足
+
+$$
+\lim_{t\to+\infty}\left|\frac{f(\gamma(t))}{\gamma(t)^n}\right|=+\infty.
+$$
+
+## 中文假设
+
+设 $f:\mathbb{C}\to\mathbb{C}$ 处处复可微，并且不是多项式函数。
+
+## 中文来源说明
+
+Paul Erdős，《Some unsolved problems》，匈牙利科学院数学研究所通讯 6（1961），221–254。印刷第 249 页，第 IV 节第 6 项，公式 IV.6.1 及其前句，Erdős 记载 Boas 已给出未发表证明。
