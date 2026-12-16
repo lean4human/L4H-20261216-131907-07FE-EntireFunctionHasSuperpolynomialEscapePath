@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Differentiability is required everywhere on the complex plane, including at zero.",
+      "clause": "entire-function-en",
+      "conclusion": "After the nonpolynomial premise, the conclusion asserts existence of a continuous path with both prescribed limits.",
+      "definitions": "Complex differentiability at every point is expressed by Differentiable with the scalar field set to the complex numbers.",
+      "dependencies": "Mathlib supplies the complex field and Differentiable used in the frozen target.",
+      "hypotheses": "Global complex differentiability is the first premise of the implication for each function.",
+      "nonvacuity": "The complex exponential is a concrete example of a globally complex differentiable nonpolynomial function.",
+      "quantifiers": "The initial universal quantifier ranges over every map from the complex numbers to the complex numbers.",
+      "scope_and_credit": "Erdős uses the entire-function hypothesis in 1961 item IV.6 and repeats it on printed page 72 of the 1982 review.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Differentiability is required everywhere on the complex plane, including at zero.",
+      "clause": "entire-function-zh",
+      "conclusion": "After the nonpolynomial premise, the conclusion asserts existence of a continuous path with both prescribed limits.",
+      "definitions": "Complex differentiability at every point is expressed by Differentiable with the scalar field set to the complex numbers.",
+      "dependencies": "Mathlib supplies the complex field and Differentiable used in the frozen target.",
+      "hypotheses": "Global complex differentiability is the first premise of the implication for each function.",
+      "nonvacuity": "The complex exponential is a concrete example of a globally complex differentiable nonpolynomial function.",
+      "quantifiers": "The initial universal quantifier ranges over every map from the complex numbers to the complex numbers.",
+      "scope_and_credit": "Erdős uses the entire-function hypothesis in 1961 item IV.6 and repeats it on printed page 72 of the 1982 review.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The negated polynomial representation excludes the zero, constant and positive-degree polynomial functions.",
+      "clause": "nonpolynomial-en",
+      "conclusion": "The asserted path exists for every function that satisfies both the entire and the nonpolynomial premises.",
+      "definitions": "Being a polynomial function means agreeing at every complex point with evaluation of a polynomial with complex coefficients.",
+      "dependencies": "The hypothesis uses Mathlib's Polynomial and its evaluation at each complex argument.",
+      "hypotheses": "The second premise excludes every such polynomial representation of the given entire function.",
+      "nonvacuity": "The exponential is included, and the exclusion is necessary because dividing a polynomial by a higher power gives a quotient tending to zero at infinity.",
+      "quantifiers": "An existential quantifier for a complex polynomial and a universal quantifier for agreement at complex inputs lie under negation.",
+      "scope_and_credit": "The 1982 first-person restatement on printed pages 72–73 explicitly provides the nonpolynomial hypothesis abbreviated in IV.6.1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The negated polynomial representation excludes the zero, constant and positive-degree polynomial functions.",
+      "clause": "nonpolynomial-zh",
+      "conclusion": "The asserted path exists for every function that satisfies both the entire and the nonpolynomial premises.",
+      "definitions": "Being a polynomial function means agreeing at every complex point with evaluation of a polynomial with complex coefficients.",
+      "dependencies": "The hypothesis uses Mathlib's Polynomial and its evaluation at each complex argument.",
+      "hypotheses": "The second premise excludes every such polynomial representation of the given entire function.",
+      "nonvacuity": "The exponential is included, and the exclusion is necessary because dividing a polynomial by a higher power gives a quotient tending to zero at infinity.",
+      "quantifiers": "An existential quantifier for a complex polynomial and a universal quantifier for agreement at complex inputs lie under negation.",
+      "scope_and_credit": "The 1982 first-person restatement on printed pages 72–73 explicitly provides the nonpolynomial hypothesis abbreviated in IV.6.1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A continuous path on the nonnegative half-line extends continuously by its value at zero on the negative half-line.",
+      "clause": "escape-path-en",
+      "conclusion": "The chosen path is continuous on the real line and its modulus tends to positive infinity as the parameter tends to positive infinity.",
+      "definitions": "Continuous and Tendsto for the complex norm at real atTop express continuity and escape to infinity.",
+      "dependencies": "This clause uses the standard continuity predicate, complex norm, and order filters from Mathlib.",
+      "hypotheses": "The path is sought for an everywhere complex differentiable function that admits no polynomial representation.",
+      "nonvacuity": "The norm limit forces the path to leave every bounded disk and rules out constant paths.",
+      "quantifiers": "For each eligible function, the existential quantifier chooses a single real-to-complex path used in the remaining conjuncts.",
+      "scope_and_credit": "The path to infinity is the one in Erdős IV.6.1 and the 1982 first question. The target covers the existence and growth claim.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A continuous path on the nonnegative half-line extends continuously by its value at zero on the negative half-line.",
+      "clause": "escape-path-zh",
+      "conclusion": "The chosen path is continuous on the real line and its modulus tends to positive infinity as the parameter tends to positive infinity.",
+      "definitions": "Continuous and Tendsto for the complex norm at real atTop express continuity and escape to infinity.",
+      "dependencies": "This clause uses the standard continuity predicate, complex norm, and order filters from Mathlib.",
+      "hypotheses": "The path is sought for an everywhere complex differentiable function that admits no polynomial representation.",
+      "nonvacuity": "The norm limit forces the path to leave every bounded disk and rules out constant paths.",
+      "quantifiers": "For each eligible function, the existential quantifier chooses a single real-to-complex path used in the remaining conjuncts.",
+      "scope_and_credit": "The path to infinity is the one in Erdős IV.6.1 and the 1982 first question. The target covers the existence and growth claim.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Escape makes the denominator nonzero eventually. Including exponent zero follows from exponent one and eventual path modulus at least one.",
+      "clause": "every-power-on-one-path-en",
+      "conclusion": "The quotient by the chosen path value raised to each natural power has modulus tending to positive infinity.",
+      "definitions": "The complex norm gives the modulus of the quotient, and the two atTop filters express the limit as the real parameter tends to positive infinity.",
+      "dependencies": "The limit uses complex division, natural exponentiation, the complex norm and order filters from Mathlib.",
+      "hypotheses": "The selected path already satisfies continuity and escape to infinity, and the function is transcendental entire.",
+      "nonvacuity": "One shared witness must satisfy an unbounded family of growth requirements. The function and path conditions give substantive constraints.",
+      "quantifiers": "The path is chosen before universal quantification over natural exponents. Each exponent uses that same path and may have its own limit threshold.",
+      "scope_and_credit": "Erdős credits Boas's unpublished result for this claim. HongJin HE's pinned theorem erdos_514 has this same conclusion for every transcendental entire function.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Escape makes the denominator nonzero eventually. Including exponent zero follows from exponent one and eventual path modulus at least one.",
+      "clause": "every-power-on-one-path-zh",
+      "conclusion": "The quotient by the chosen path value raised to each natural power has modulus tending to positive infinity.",
+      "definitions": "The complex norm gives the modulus of the quotient, and the two atTop filters express the limit as the real parameter tends to positive infinity.",
+      "dependencies": "The limit uses complex division, natural exponentiation, the complex norm and order filters from Mathlib.",
+      "hypotheses": "The selected path already satisfies continuity and escape to infinity, and the function is transcendental entire.",
+      "nonvacuity": "One shared witness must satisfy an unbounded family of growth requirements. The function and path conditions give substantive constraints.",
+      "quantifiers": "The path is chosen before universal quantification over natural exponents. Each exponent uses that same path and may have its own limit threshold.",
+      "scope_and_credit": "Erdős credits Boas's unpublished result for this claim. HongJin HE's pinned theorem erdos_514 has this same conclusion for every transcendental entire function.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f8e42a56c8dbef30b95678ce25aaf8e0ca5ddeb94665a02ff378fb8ac3774fe1",
+  "repository": "lean4human/L4H-20261216-131907-07FE-EntireFunctionHasSuperpolynomialEscapePath",
+  "reviewer_operation": "site-review-RGA3fDr_KpJBsRPky6-V53y8pRFG2bhnIKS5UWlghGc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Equation IV.6.1 and the 1982 first-person restatement fix the first path existence claim, its nonpolynomial hypothesis and the historical Boas credit. A path witnessing the Lean proposition answers the affirmative claim for all exponents at once. A failure of the proposition gives an eligible function for which every continuous escaping path fails the required limit for some exponent. The half-line and real-line path presentations are equivalent by restriction and constant extension. The fixed declaration Erdos514.erdos_514 has the entire scope after currying its two premises.",
+  "source_digest": "e628c071f506eced024846f7eef1c338633970f0c5ea191ba64e7df854a379a0",
+  "target_id": "proposition"
+}
