@@ -32,9 +32,9 @@ Authors: Paul Erdős
 
 Location: Paul Erdős, Some unsolved problems (1961), printed p. 249, Section IV, item 6, equation IV.6.1 and the preceding sentence.
 
-Erdős credits Ralph P. Boas Jr. with the unpublished proof. An unsigned note shared by Przemek Chojecki gives a proof using Wu’s theorem. HongJin HE supplies an independent Lean proof.
+Erdős credits Ralph P. Boas Jr. with an unpublished proof. HongJin HE supplies an independent Lean proof of the complete proposition. Przemek Chojecki shared a later unsigned note discussing the question.
 
-Previous manuscript commit: `f29e7a95e9003fbadcfcb0b122fe19d2f1a6eb47`
+Previous manuscript commit: `00940287ded9fb7b5220b6ce6d32ca12591a1c8a`
 
 ## 中文题名
 
