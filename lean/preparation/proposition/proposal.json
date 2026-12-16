@@ -1,0 +1,117 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $f:\\mathbb{C}\\to\\mathbb{C}$ be complex differentiable everywhere",
+      "id": "entire-function-en",
+      "lean_fragment": "∀ f : ℂ → ℂ, Differentiable ℂ f →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "设 $f:\\mathbb{C}\\to\\mathbb{C}$ 处处复可微",
+      "id": "entire-function-zh",
+      "lean_fragment": "∀ f : ℂ → ℂ, Differentiable ℂ f →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "suppose that it is not a polynomial function.",
+      "id": "nonpolynomial-en",
+      "lean_fragment": "(¬ ∃ p : Polynomial ℂ, ∀ z : ℂ, f z = p.eval z) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "并且不是多项式函数。",
+      "id": "nonpolynomial-zh",
+      "lean_fragment": "(¬ ∃ p : Polynomial ℂ, ∀ z : ℂ, f z = p.eval z) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "A path to infinity is a continuous map $\\gamma:\\mathbb{R}\\to\\mathbb{C}$ with $|\\gamma(t)|\\to+\\infty$ as $t\\to+\\infty$. Only its restriction to $[0,\\infty)$ is relevant.",
+      "id": "escape-path-en",
+      "lean_fragment": "∃ γ : ℝ → ℂ, Continuous γ ∧\n      Tendsto (fun t ↦ ‖γ t‖) atTop atTop ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "趋于无穷远的路径是连续映射 $\\gamma:\\mathbb{R}\\to\\mathbb{C}$，满足 $t\\to+\\infty$ 时 $|\\gamma(t)|\\to+\\infty$。只用到它在 $[0,\\infty)$ 上的限制。",
+      "id": "escape-path-zh",
+      "lean_fragment": "∃ γ : ℝ → ℂ, Continuous γ ∧\n      Tendsto (fun t ↦ ‖γ t‖) atTop atTop ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Every such $f$ admits a path $\\gamma$ to infinity such that, for every $n\\in\\mathbb{N}$,\n\n$$\n\\lim_{t\\to+\\infty}\\left|\\frac{f(\\gamma(t))}{\\gamma(t)^n}\\right|=+\\infty.\n$$",
+      "id": "every-power-on-one-path-en",
+      "lean_fragment": "∃ γ : ℝ → ℂ, Continuous γ ∧\n      Tendsto (fun t ↦ ‖γ t‖) atTop atTop ∧\n      ∀ n : ℕ, Tendsto (fun t ↦ ‖f (γ t) / (γ t) ^ n‖) atTop atTop",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "对每个这样的 $f$，存在一条趋于无穷远的路径 $\\gamma$，使每个 $n\\in\\mathbb{N}$ 都满足\n\n$$\n\\lim_{t\\to+\\infty}\\left|\\frac{f(\\gamma(t))}{\\gamma(t)^n}\\right|=+\\infty.\n$$",
+      "id": "every-power-on-one-path-zh",
+      "lean_fragment": "∃ γ : ℝ → ℂ, Continuous γ ∧\n      Tendsto (fun t ↦ ‖γ t‖) atTop atTop ∧\n      ∀ n : ℕ, Tendsto (fun t ↦ ‖f (γ t) / (γ t) ^ n‖) atTop atTop",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-15a5141822ac45c5bb08afc08280456514d6afa6",
+  "reading": {
+    "en": {
+      "contribution": "The frozen Lean proposition specifies a continuous path whose modulus tends to infinity. It places the path before the quantifier over natural powers, so the same path serves every power.",
+      "credit": "Paul Erdős posed the question and credited Ralph P. Boas Jr. with an unpublished proof. HongJin HE's pinned Lean development supplies a proof of the complete proposition. Przemek Chojecki shared an unsigned note discussing the problem.",
+      "motivation": "A transcendental entire function dominates every fixed power on sufficiently large circles when measured by its maximum modulus. Erdős asked whether one continuous path to infinity can realize growth beyond every power.",
+      "statement": "A path to infinity is a continuous map $\\gamma:\\mathbb{R}\\to\\mathbb{C}$ with $|\\gamma(t)|\\to+\\infty$ as $t\\to+\\infty$. Only its restriction to $[0,\\infty)$ is relevant.\n\nEvery such $f$ admits a path $\\gamma$ to infinity such that, for every $n\\in\\mathbb{N}$,\n\n$$\n\\lim_{t\\to+\\infty}\\left|\\frac{f(\\gamma(t))}{\\gamma(t)^n}\\right|=+\\infty.\n$$",
+      "title": "Superpolynomial growth of transcendental entire functions along one path"
+    },
+    "zh": {
+      "contribution": "冻结的 Lean 命题明确路径连续且模趋于无穷，并将路径的存在量词放在自然数幂次的全称量词之前，准确表达同一条路径适用所有幂次。",
+      "credit": "Paul Erdős 提出此问，并将未发表的证明归功于 Ralph P. Boas Jr.。HongJin HE 在固定提交中给出了完整命题的 Lean 证明。Przemek Chojecki 分享了一份讨论此题的未署名笔记。",
+      "motivation": "超越整函数在充分大的圆周上的最大模最终超过任意给定的幂。Erdős 问，能否沿同一条连续的趋无穷远路径实现对所有幂次的超越。",
+      "statement": "趋于无穷远的路径是连续映射 $\\gamma:\\mathbb{R}\\to\\mathbb{C}$，满足 $t\\to+\\infty$ 时 $|\\gamma(t)|\\to+\\infty$。只用到它在 $[0,\\infty)$ 上的限制。\n\n对每个这样的 $f$，存在一条趋于无穷远的路径 $\\gamma$，使每个 $n\\in\\mathbb{N}$ 都满足\n\n$$\n\\lim_{t\\to+\\infty}\\left|\\frac{f(\\gamma(t))}{\\gamma(t)^n}\\right|=+\\infty.\n$$",
+      "title": "超越整函数沿同一条路径的超多项式增长"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-131907-07FE-EntireFunctionHasSuperpolynomialEscapePath",
+  "review_scope": {
+    "boundary_cases": "The negative parameter half extends constantly from zero. The escape condition makes zero denominators irrelevant eventually. The exponent-zero limit follows from the exponent-one limit.",
+    "correspondence": {
+      "conclusion": "For every such function, there exists one escaping continuous path with quotient modulus tending to positive infinity for each natural exponent.",
+      "correspondence": "The English and Chinese texts and the fixed Lean body agree on the two hypotheses, the path domain and escape, the position of the path quantifier, and the modulus of the quotient.",
+      "definitions": "A transcendental entire function is complex differentiable everywhere and is nonpolynomial. A path to infinity is a continuous complex-valued path whose norm diverges at the positive end of its real parameter.",
+      "hypotheses": "The 1961 paragraph assumes an entire function. The 1982 restatement specifies that it is nonpolynomial. The target takes precisely these two hypotheses.",
+      "reviewer": "site-review-RGA3fDr_KpJBsRPky6-V53y8pRFG2bhnIKS5UWlghGc",
+      "scope": "The frozen proposition is the first question of Erdős Problem 514, corresponding to IV.6.1. It captures the existence of an escaping path with simultaneous superpolynomial growth.",
+      "source_statement": "Erdős, Some unsolved problems, item IV.6, printed p. 249, equation IV.6.1, read with his explicit restatement on pp. 72–73 of the 1982 review."
+    },
+    "dependencies": "The freeze imports Mathlib and uses the Filter namespace. The pinned upstream theorem is cited as prior literature. Its premise conjoins the same two assumptions that the frozen target takes successively.",
+    "domains": "The function maps the complex plane to itself. The exponent is a natural number, and the continuous path takes real parameters into the complex plane.",
+    "nonvacuity": "The complex exponential satisfies the hypotheses and grows faster than powers on the positive real ray. Polynomial examples fail the excluded hypothesis for the stated growth conclusion.",
+    "preparer": "site-publication-15a5141822ac45c5bb08afc08280456514d6afa6",
+    "reviewer": "site-review-RGA3fDr_KpJBsRPky6-V53y8pRFG2bhnIKS5UWlghGc",
+    "source_sha256": "e628c071f506eced024846f7eef1c338633970f0c5ea191ba64e7df854a379a0",
+    "target_digest": "1e8171dbe6e58302d2778df7d0e2f85f0daee5fc967a1c12abd3d47e07d69a82"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Paul Erdős"
+    ],
+    "locator": "Paul Erdős, Some unsolved problems (1961), printed p. 249, Section IV, item 6, equation IV.6.1 and the preceding sentence.",
+    "path": "README.md",
+    "prior_credit": "Erdős credits Ralph P. Boas Jr. with an unpublished proof. HongJin HE supplies an independent Lean proof of the complete proposition. Przemek Chojecki shared a later unsigned note discussing the question.",
+    "revision": "15a5141822ac45c5bb08afc08280456514d6afa6",
+    "sha256": "e628c071f506eced024846f7eef1c338633970f0c5ea191ba64e7df854a379a0"
+  },
+  "source_digest": "e628c071f506eced024846f7eef1c338633970f0c5ea191ba64e7df854a379a0",
+  "sources": {
+    "README.md": {
+      "sha256": "e628c071f506eced024846f7eef1c338633970f0c5ea191ba64e7df854a379a0"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Filter\n\ndef wishpool_target_prop : Prop :=\n  ∀ f : ℂ → ℂ, Differentiable ℂ f →\n    (¬ ∃ p : Polynomial ℂ, ∀ z : ℂ, f z = p.eval z) →\n    ∃ γ : ℝ → ℂ, Continuous γ ∧\n      Tendsto (fun t ↦ ‖γ t‖) atTop atTop ∧\n      ∀ n : ℕ, Tendsto (fun t ↦ ‖f (γ t) / (γ t) ^ n‖) atTop atTop\n",
+    "state": "preparing",
+    "target_digest": "1e8171dbe6e58302d2778df7d0e2f85f0daee5fc967a1c12abd3d47e07d69a82"
+  },
+  "target_id": "proposition"
+}

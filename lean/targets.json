@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "1e8171dbe6e58302d2778df7d0e2f85f0daee5fc967a1c12abd3d47e07d69a82",
-      "source": {
-        "revision": "15a5141822ac45c5bb08afc08280456514d6afa6",
-        "path": "README.md",
-        "sha256": "e628c071f506eced024846f7eef1c338633970f0c5ea191ba64e7df854a379a0",
-        "authors": [
-          "Paul Erdős"
-        ],
-        "locator": "Paul Erdős, Some unsolved problems (1961), printed p. 249, Section IV, item 6, equation IV.6.1 and the preceding sentence.",
-        "prior_credit": "Erdős credits Ralph P. Boas Jr. with an unpublished proof. HongJin HE supplies an independent Lean proof of the complete proposition. Przemek Chojecki shared a later unsigned note discussing the question."
-      },
       "reading": {
         "en": {
           "statement": "A path to infinity is a continuous map $\\gamma:\\mathbb{R}\\to\\mathbb{C}$ with $|\\gamma(t)|\\to+\\infty$ as $t\\to+\\infty$. Only its restriction to $[0,\\infty)$ is relevant.\n\nEvery such $f$ admits a path $\\gamma$ to infinity such that, for every $n\\in\\mathbb{N}$,\n\n$$\n\\lim_{t\\to+\\infty}\\left|\\frac{f(\\gamma(t))}{\\gamma(t)^n}\\right|=+\\infty.\n$$",
@@ -35,7 +23,43 @@
           "title": "超越整函数沿同一条路径的超多项式增长",
           "value": "形式化目标明确同一条路径同时适用于所有多项式幂次。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The negative parameter half extends constantly from zero. The escape condition makes zero denominators irrelevant eventually. The exponent-zero limit follows from the exponent-one limit.",
+        "correspondence": {
+          "conclusion": "For every such function, there exists one escaping continuous path with quotient modulus tending to positive infinity for each natural exponent.",
+          "correspondence": "The English and Chinese texts and the fixed Lean body agree on the two hypotheses, the path domain and escape, the position of the path quantifier, and the modulus of the quotient.",
+          "definitions": "A transcendental entire function is complex differentiable everywhere and is nonpolynomial. A path to infinity is a continuous complex-valued path whose norm diverges at the positive end of its real parameter.",
+          "hypotheses": "The 1961 paragraph assumes an entire function. The 1982 restatement specifies that it is nonpolynomial. The target takes precisely these two hypotheses.",
+          "reviewer": "site-review-RGA3fDr_KpJBsRPky6-V53y8pRFG2bhnIKS5UWlghGc",
+          "scope": "The frozen proposition is the first question of Erdős Problem 514, corresponding to IV.6.1. It captures the existence of an escaping path with simultaneous superpolynomial growth.",
+          "source_statement": "Erdős, Some unsolved problems, item IV.6, printed p. 249, equation IV.6.1, read with his explicit restatement on pp. 72–73 of the 1982 review."
+        },
+        "dependencies": "The freeze imports Mathlib and uses the Filter namespace. The pinned upstream theorem is cited as prior literature. Its premise conjoins the same two assumptions that the frozen target takes successively.",
+        "domains": "The function maps the complex plane to itself. The exponent is a natural number, and the continuous path takes real parameters into the complex plane.",
+        "evidence": {
+          "audit_sha256": "98e2e33f9aa54eb66833a002b5cbe9d36af4a7d6a7029eefe6330e8bb5491ab6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f8e42a56c8dbef30b95678ce25aaf8e0ca5ddeb94665a02ff378fb8ac3774fe1"
+        },
+        "nonvacuity": "The complex exponential satisfies the hypotheses and grows faster than powers on the positive real ray. Polynomial examples fail the excluded hypothesis for the stated growth conclusion.",
+        "preparer": "site-publication-15a5141822ac45c5bb08afc08280456514d6afa6",
+        "reviewer": "site-review-RGA3fDr_KpJBsRPky6-V53y8pRFG2bhnIKS5UWlghGc",
+        "source_sha256": "e628c071f506eced024846f7eef1c338633970f0c5ea191ba64e7df854a379a0",
+        "target_digest": "1e8171dbe6e58302d2778df7d0e2f85f0daee5fc967a1c12abd3d47e07d69a82"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Paul Erdős, Some unsolved problems (1961), printed p. 249, Section IV, item 6, equation IV.6.1 and the preceding sentence.",
+        "path": "README.md",
+        "prior_credit": "Erdős credits Ralph P. Boas Jr. with an unpublished proof. HongJin HE supplies an independent Lean proof of the complete proposition. Przemek Chojecki shared a later unsigned note discussing the question.",
+        "revision": "15a5141822ac45c5bb08afc08280456514d6afa6",
+        "sha256": "e628c071f506eced024846f7eef1c338633970f0c5ea191ba64e7df854a379a0"
+      },
+      "state": "ready",
+      "target_digest": "1e8171dbe6e58302d2778df7d0e2f85f0daee5fc967a1c12abd3d47e07d69a82"
     }
   }
 }
